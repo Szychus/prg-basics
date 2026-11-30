@@ -13,7 +13,7 @@ with open(email_file, 'r') as file:
 
 # regular expression pattern
 # for amounts
-pattern = r'\d+\.\d{2}'
+pattern = '\\d{2,3}'
 
 # extract numbers from email
 # tip: findall() method returns an array
@@ -25,4 +25,4 @@ for amount in amounts:
    total += float(amount)   
 
 # print result
-print(f"Total money spent: ${total:.2f}")
+print(f"Total money spent: €{total:.2f}")
